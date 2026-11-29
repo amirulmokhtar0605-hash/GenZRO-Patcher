@@ -1,23 +1,30 @@
 # GenZRO Costume Patch
 
-**Status: PRE-RELEASE — not ready for public player installation.**
+**Status: PRE-RELEASE — data overlay untuk ujian, bukan installer lengkap untuk pemain.**
 
-This folder contains the documentation for the GenZRO costume data overlay. The prepared ZIP package is currently maintained separately and has not yet been uploaded as a repository asset.
+Folder ini menyimpan bahan audit dan overlay data costume GenZRO secara berasingan daripada fail patcher utama.
 
-## Audit snapshot
+## Kandungan pakej
+- `Client/System/itemInfo_C.lua` — overlay item-info costume.
+- `Server/item_db.yml` — rekod costume untuk rAthena.
+- `Costume-List/` — senarai calon audit dan senarai yang disahkan melalui ujian equip.
+- `Audit/` — laporan audit dan log pembaikan.
+- `INSTALL-MY.md` — panduan pemasangan ujian dalam Bahasa Melayu.
+- `CHANGELOG.md` — sejarah perubahan.
 
-- 3,142 costume records were included in the audit.
-- 2,169 records had no issue in the original data audit.
-- 399 Group A records received icon-resource repairs using reference matches.
-- Vesper Headgear (item ID `15838`) is the only costume explicitly reported as tested in-game by the server owner.
-- Blazing Angel Wings (item ID `15836`) is explicitly excluded.
+## Status audit
+Sebanyak **2,568 rekod** dimasukkan sebagai calon data: 2,169 rekod audit-clean dan 399 pembaikan resource icon berdasarkan padanan rujukan. Angka ini bukan bukti semua costume boleh dipakai atau dipaparkan dengan betul.
 
-These figures describe data-audit status, **not** proof that every costume sprite renders or equips correctly.
+**Vesper Headgear (ID 15838)** sahaja direkodkan sebagai berjaya diuji equip berdasarkan pengesahan pemilik server.
 
-## Important limitations
+## Batasan penting
+Pakej ini belum mengandungi atau mengesahkan kelengkapan aset grafik `.spr`, `.act`, `.bmp` dan mapping accessory/view. Icon item tidak membuktikan sprite watak tersedia.
 
-The client icon resources (`identifiedResourceName` / `unidentifiedResourceName`) are not character sprite files. The `.spr` / `.act` assets and accessory mapping files still need to be checked and packaged. Do not distribute this as a complete working costume patch yet.
+## Pengecualian
+Costume Blazing Angel Wings (ID 15836) dikecualikan.
 
-## Files
+## Pemasangan
+Ikut [INSTALL-MY.md](INSTALL-MY.md). Backup fail dahulu, uji pada salinan client/server, dan semak konflik ID sebelum menggabungkan YAML.
 
-See `INSTALL-MY.md` for the server owner's test procedure and `CHANGELOG.md` for the current scope.
+## Hak pengedaran
+Jangan tambah atau edar aset grafik, GRF atau fail client pihak ketiga melainkan hak pengedaran membenarkannya.
