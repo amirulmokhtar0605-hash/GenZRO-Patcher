@@ -2,18 +2,20 @@
 
 **Status: PRE-RELEASE — data overlay untuk ujian, bukan installer lengkap untuk pemain.**
 
-Folder ini menyimpan bahan audit dan overlay data costume GenZRO secara berasingan daripada fail patcher utama.
+Folder ini disediakan untuk bahan patch costume GenZRO, berasingan daripada fail patcher utama.
 
-## Kandungan pakej
-- `Client/System/itemInfo_C.lua` — overlay item-info costume.
+## Kandungan release staging
+Pakej staging mengandungi:
+- `Client/System/itemInfo_C.lua` — overlay item-info client.
 - `Server/item_db.yml` — rekod costume untuk rAthena.
-- `Costume-List/` — senarai calon audit dan senarai yang disahkan melalui ujian equip.
+- `Costume-List/` — senarai calon audit dan senarai ujian dalam game.
 - `Audit/` — laporan audit dan log pembaikan.
-- `INSTALL-MY.md` — panduan pemasangan ujian dalam Bahasa Melayu.
-- `CHANGELOG.md` — sejarah perubahan.
+- Panduan pemasangan Bahasa Melayu dan checksum SHA-256.
+
+**Nota status GitHub:** setakat commit ini, folder GitHub mengandungi dokumentasi sahaja. Fail data dan arkib ZIP belum berjaya dimuat naik ke GitHub melalui sambungan yang tersedia. Arkib staging disediakan berasingan untuk semakan sebelum release.
 
 ## Status audit
-Sebanyak **2,568 rekod** dimasukkan sebagai calon data: 2,169 rekod audit-clean dan 399 pembaikan resource icon berdasarkan padanan rujukan. Angka ini bukan bukti semua costume boleh dipakai atau dipaparkan dengan betul.
+Jumlah calon data ialah **2,568 rekod**: 2,169 rekod audit-clean dan 399 pembaikan resource icon berdasarkan padanan rujukan. Ini bukan bukti bahawa semua costume boleh dipakai atau dipaparkan dengan betul.
 
 **Vesper Headgear (ID 15838)** sahaja direkodkan sebagai berjaya diuji equip berdasarkan pengesahan pemilik server.
 
