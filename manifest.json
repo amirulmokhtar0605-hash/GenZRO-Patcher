@@ -1,5 +1,6 @@
 {
-  "version": "0.1.7",
-  "packageUrl": "https://raw.githubusercontent.com/amirulmokhtar0605-hash/GenZRO-Patcher/main/GenZRO_Patch_v0.1.7.zip",
-  "sha256": "97e4a127eea5c47969f55b6231cb337e67c8fbf25a9a002a6c9bdb241f90fe6a"
+  "version": "0.1.8",
+  "packageUrl": "https://github.com/OWNER/REPO/releases/latest/download/GenZRO_v8_ItemFix_Patch.zip",
+  "sha256": "71897ee08c9f78a45d5915452524429cbaf0fd1474ee46e58629113b503f6d6f",
+  "news": "GenZRO v8: Megingjard item display fix (+10 job-specific stat, 1 slot) and Solar item display fix (2 slots)."
 }
